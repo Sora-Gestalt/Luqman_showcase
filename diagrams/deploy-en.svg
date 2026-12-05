@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 993 232" font-family="Segoe UI,sans-serif"><defs><marker id="mdeploy0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3A30"/></marker></defs>
+<rect width="993" height="232" rx="12" fill="#F4F7F5"/>
+<polyline points="475,50 518,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy0)"/>
+<polyline points="730,50 773,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy0)"/>
+<polyline points="369,92 369,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy0)"/>
+<polyline points="475,50 496,50 496,182 518,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy0)"/>
+<polyline points="263,182 220,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy0)"/>
+<polyline points="114,140 114,92" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy0)"/>
+<rect x="8" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="114" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Development PC</text>
+<text x="114" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle">dashboard, code, docs</text>
+<rect x="263" y="8" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="369" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Experiment PC</text>
+<text x="369" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">Lab runner and</text>
+<text x="369" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">dashboard</text>
+<rect x="518" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="624" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">llama.cpp b12633</text>
+<text x="624" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">one model server</text>
+<text x="624" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">per GPU used</text>
+<rect x="773" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="879" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">2 x RTX 4090</text>
+<text x="879" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle">27B ran on one GPU</text>
+<rect x="8" y="140" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="114" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Snapshot</text>
+<text x="114" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle">copied by the team</text>
+<rect x="263" y="140" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="369" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">MongoDB 7</text>
+<text x="369" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle">all runs</text>
+<rect x="518" y="140" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="624" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Docker in WSL2</text>
+<text x="624" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle">AppWorld and WebShop</text></svg>

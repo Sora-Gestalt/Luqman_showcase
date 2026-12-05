@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 993 232" font-family="Dubai,Segoe UI,sans-serif"><defs><marker id="mdeploy1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3A30"/></marker></defs>
+<rect width="993" height="232" rx="12" fill="#F4F7F5"/>
+<polyline points="518,50 475,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy1)"/>
+<polyline points="263,50 220,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy1)"/>
+<polyline points="624,92 624,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy1)"/>
+<polyline points="518,50 496,50 496,182 475,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy1)"/>
+<polyline points="730,182 773,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy1)"/>
+<polyline points="879,140 879,92" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdeploy1)"/>
+<rect x="773" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="879" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">جهاز التطوير</text>
+<text x="879" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">اللوحة والشيفرة</text>
+<text x="879" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">والوثائق</text>
+<rect x="518" y="8" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="624" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">جهاز التجارب</text>
+<text x="624" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">المشغّل ولوحة</text>
+<text x="624" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">التحكم</text>
+<rect x="263" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="369" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">llama.cpp b12633</text>
+<text x="369" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">خادم لكل معالج</text>
+<text x="369" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">مستخدم</text>
+<rect x="8" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="114" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">معالجا RTX 4090</text>
+<text x="114" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">27B على معالج واحد</text>
+<rect x="773" y="140" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="879" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">لقطة بيانات</text>
+<text x="879" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">ينقلها الفريق</text>
+<rect x="518" y="140" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="624" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">MongoDB 7</text>
+<text x="624" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">كل التشغيلات</text>
+<rect x="263" y="140" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="369" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">Docker في WSL2</text>
+<text x="369" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">AppWorld و WebShop</text></svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 993 364" font-family="Segoe UI,sans-serif"><defs><marker id="mtesting0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3A30"/></marker></defs>
+<rect width="993" height="364" rx="12" fill="#F4F7F5"/>
+<polyline points="220,50 263,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mtesting0)"/>
+<polyline points="475,50 518,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mtesting0)"/>
+<polyline points="730,50 773,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mtesting0)"/>
+<polyline points="369,140 369,92" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mtesting0)"/>
+<polyline points="114,140 114,116 369,116 369,92" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mtesting0)"/>
+<polyline points="624,92 624,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mtesting0)"/>
+<polyline points="879,92 879,116 624,116 624,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mtesting0)"/>
+<polyline points="624,224 624,248 369,248 369,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mtesting0)"/>
+<polyline points="624,224 624,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mtesting0)"/>
+<polyline points="624,224 624,248 879,248 879,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mtesting0)"/>
+<rect x="8" y="8" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="114" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Candidate</text>
+<text x="114" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle">one lesson version</text>
+<rect x="263" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Test suite</text>
+<text x="369" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">same cases for every</text>
+<text x="369" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">version</text>
+<rect x="518" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="624" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Level 1: text</text>
+<text x="624" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">judge reads the lesson</text>
+<text x="624" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">against each rubric</text>
+<rect x="773" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="879" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Level 2: behavior</text>
+<text x="879" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">agent answers with and</text>
+<text x="879" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">without the lesson</text>
+<rect x="8" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="114" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Generated cases</text>
+<text x="114" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle">3, written once by</text>
+<text x="114" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle">the local model</text>
+<rect x="263" y="140" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="369" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Fixed bank</text>
+<text x="369" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle">57 cases, 16 categories,</text>
+<text x="369" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle">written at build time</text>
+<rect x="518" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Decide</text>
+<text x="624" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle">by pass rate and</text>
+<text x="624" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle">attempts left</text>
+<rect x="263" y="272" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="369" y="306" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Admit</text>
+<text x="369" y="328" font-size="14.5" fill="#1F3A30" text-anchor="middle">0.8 or more at both</text>
+<rect x="518" y="272" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="299" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Refine</text>
+<text x="624" y="321" font-size="14.5" fill="#1F3A30" text-anchor="middle">0.5 to 0.8,</text>
+<text x="624" y="339" font-size="14.5" fill="#1F3A30" text-anchor="middle">attempts left</text>
+<rect x="773" y="272" width="212" height="84" rx="10" fill="#F8E9E7" stroke="#B4463A" stroke-width="1.5"/>
+<text x="879" y="306" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Discard</text>
+<text x="879" y="328" font-size="14.5" fill="#1F3A30" text-anchor="middle">otherwise</text></svg>

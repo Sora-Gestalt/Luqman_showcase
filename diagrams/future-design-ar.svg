@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" font-family="'Dubai','Segoe UI',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#17171C"/></marker></defs>
+<rect width="1280" height="800" fill="#FAF8F4"/>
+<text x="1240" y="58" font-size="31" font-weight="600" fill="#17171C" text-anchor="start" direction="rtl">دروس بمساعدة كاشف مع RAG</text>
+<text x="1240" y="90" font-size="17" font-weight="600" fill="#B4472E" text-anchor="start" direction="rtl">تصميم مستقبلي مقترح، لم يُنفَّذ ولم يُختبر بعد</text>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="1040,192 990,192"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="790,192 740,192"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="540,192 490,192"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="290,192 240,192"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="440,150 440,122 640,122 640,150"/>
+<rect x="478.0" y="112" width="124" height="21" fill="#FAF8F4"/>
+<text x="540" y="127" font-size="14.5" font-weight="500" fill="#55524D" text-anchor="middle" direction="rtl">الخطوة التالية</text>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="890,325 890,234"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="1140,325 1140,280 940,280 940,234"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="390,234 390,325"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="330,234 330,280 140,280 140,325"/>
+<rect x="372.0" y="269" width="36" height="21" fill="#FAF8F4"/>
+<text x="390" y="284" font-size="14.5" font-weight="500" fill="#55524D" text-anchor="middle" direction="rtl">خطأ</text>
+<rect x="206.0" y="270" width="68" height="21" fill="#FAF8F4"/>
+<text x="240" y="285" font-size="14.5" font-weight="500" fill="#55524D" text-anchor="middle" direction="rtl">بلا خطأ</text>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="390,409 390,480"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="140,409 140,480"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="240,522 290,522"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="490,522 540,522"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="740,522 790,522"/>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="890,480 890,409"/>
+<rect x="872.0" y="435" width="36" height="21" fill="#FAF8F4"/>
+<text x="890" y="450" font-size="14.5" font-weight="500" fill="#55524D" text-anchor="middle" direction="rtl">نجح</text>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="990,522 1040,522"/>
+<rect x="997.0" y="496" width="36" height="21" fill="#FAF8F4"/>
+<text x="1015" y="511" font-size="14.5" font-weight="500" fill="#55524D" text-anchor="middle" direction="rtl">فشل</text>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="950,564 950,685 740,685"/>
+<rect x="800.0" y="675" width="100" height="21" fill="#FAF8F4"/>
+<text x="850" y="690" font-size="14.5" font-weight="500" fill="#55524D" text-anchor="middle" direction="rtl">قارب النجاح</text>
+<polyline fill="none" stroke="#17171C" stroke-width="1.8" marker-end="url(#a)" points="740,645 840,645 840,564"/>
+<rect x="794.0" y="590" width="92" height="21" fill="#FAF8F4"/>
+<text x="840" y="605" font-size="14.5" font-weight="500" fill="#55524D" text-anchor="middle" direction="rtl">نسخة جديدة</text>
+<rect x="1040" y="150" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="1140" y="185" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">المهمة</text>
+<text x="1140" y="211" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">طلب المستخدم</text>
+<rect x="790" y="150" width="200" height="84" rx="14" fill="#FFE6DF" stroke="#FF7759" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="890" y="185" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">مسترجِع RAG</text>
+<text x="890" y="211" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">يختار الدروس والوثائق المناسبة</text>
+<rect x="540" y="150" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="640" y="185" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">الوكيل</text>
+<text x="640" y="211" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">نموذج لغوي محلي</text>
+<rect x="290" y="150" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="390" y="185" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">الأدوات</text>
+<text x="390" y="211" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">تنفيذ الفعل</text>
+<rect x="40" y="150" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="140" y="185" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">النتيجة</text>
+<text x="140" y="211" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">تظهر للمستخدم</text>
+<rect x="1040" y="325" width="200" height="84" rx="14" fill="#FFE6DF" stroke="#FF7759" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="1140" y="360" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">وثائق الأدوات</text>
+<text x="1140" y="386" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">نصوص مرجعية</text>
+<rect x="790" y="325" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="890" y="360" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">مكتبة الدروس</text>
+<text x="890" y="386" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">دروس مختبَرة ونشطة</text>
+<rect x="290" y="325" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="390" y="360" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">فشل استدعاء أداة</text>
+<text x="390" y="386" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">يُسجَّل مع سببه</text>
+<rect x="40" y="325" width="200" height="84" rx="14" fill="#F3E4F8" stroke="#A85CBD" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="140" y="360" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">الكاشف</text>
+<text x="140" y="386" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">خطأ صامت؟ يراقب فقط</text>
+<rect x="1040" y="480" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="1140" y="515" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">الاستبعاد</text>
+<text x="1140" y="541" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">يُحفظ ولا يُستخدم</text>
+<rect x="790" y="480" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="890" y="515" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">اختبار الدرس</text>
+<text x="890" y="541" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">فحص النص والسلوك</text>
+<rect x="540" y="480" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="640" y="515" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">كتابة الدرس</text>
+<text x="640" y="541" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">نموذج محلي</text>
+<rect x="290" y="480" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="390" y="515" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">إيجاد النمط</text>
+<text x="390" y="541" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">في دفعة من الإخفاقات</text>
+<rect x="40" y="480" width="200" height="84" rx="14" fill="#FFE6DF" stroke="#FF7759" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="140" y="515" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">التأكيد</text>
+<text x="140" y="541" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">مقارنة بالأدلة اللاحقة</text>
+<rect x="540" y="620" width="200" height="84" rx="14" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="640" y="655" font-size="18" font-weight="600" fill="#17171C" text-anchor="middle" direction="rtl">التحسين</text>
+<text x="640" y="681" font-size="14.5" font-weight="400" fill="#4A4843" text-anchor="middle" direction="rtl">قارب النجاح أو تكرر فشله</text>
+<rect x="1218" y="734" width="22" height="16" rx="4" fill="#FFFFFF" stroke="#39594D" stroke-width="2"/>
+<text x="1208" y="748" font-size="15" font-weight="400" fill="#17171C" text-anchor="start" direction="rtl">موجود في المختبر حاليًا</text>
+<rect x="918" y="734" width="22" height="16" rx="4" fill="#FFE6DF" stroke="#FF7759" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="908" y="748" font-size="15" font-weight="400" fill="#17171C" text-anchor="start" direction="rtl">جديد</text>
+<rect x="758" y="734" width="22" height="16" rx="4" fill="#F3E4F8" stroke="#A85CBD" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="748" y="748" font-size="15" font-weight="400" fill="#17171C" text-anchor="start" direction="rtl">مستوحى من Sentry (بدور جديد)</text>
+<text x="1240" y="782" font-size="15" font-weight="400" fill="#4A4843" text-anchor="start" direction="rtl">لا يغيّر الكاشف فعل الوكيل، بل يضيف إخفاقات محتملة ليتعلم منها مسار الدروس.</text></svg>

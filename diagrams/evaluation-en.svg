@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 993 364" font-family="Segoe UI,sans-serif"><defs><marker id="mevaluation0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3A30"/></marker></defs>
+<rect width="993" height="364" rx="12" fill="#F4F7F5"/>
+<polyline points="220,50 263,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation0)"/>
+<polyline points="475,50 518,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation0)"/>
+<polyline points="730,50 773,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation0)"/>
+<polyline points="624,92 624,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation0)"/>
+<polyline points="879,92 879,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation0)"/>
+<polyline points="624,224 624,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation0)"/>
+<polyline points="879,224 879,248 624,248 624,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation0)"/>
+<rect x="8" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="114" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Same 100 tasks</text>
+<text x="114" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">same order within</text>
+<text x="114" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">a repetition</text>
+<rect x="263" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">One run each</text>
+<text x="369" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle">every strategy</text>
+<rect x="518" y="8" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="624" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Pair</text>
+<text x="624" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">same model, commit</text>
+<text x="624" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">and repetition</text>
+<rect x="773" y="8" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="879" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Gain</text>
+<text x="879" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">difference per</text>
+<text x="879" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">repetition</text>
+<rect x="518" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Task bootstrap</text>
+<text x="624" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle">100 task differences,</text>
+<text x="624" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle">10,000 resamples</text>
+<rect x="773" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="879" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">t-interval</text>
+<text x="879" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle">repetitions as units</text>
+<rect x="518" y="272" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="624" y="299" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Report both</text>
+<text x="624" y="321" font-size="14.5" fill="#1F3A30" text-anchor="middle">and say which was</text>
+<text x="624" y="339" font-size="14.5" fill="#1F3A30" text-anchor="middle">planned in advance</text></svg>

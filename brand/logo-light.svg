@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 120 408 340" role="img" aria-label="Luqman"><title>Luqman · لقمان</title>
+  <defs>
+    <mask id="cutb" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#fff"/>
+      <g fill="none" stroke="#000" stroke-width="13">
+        <path d="M60 214H452"/>
+        <path d="M206 128L184 214L256 412"/>
+        <path d="M306 128L328 214L256 412"/>
+      </g>
+      <path d="M256 158Q263 207 304 214Q263 221 256 270Q249 221 208 214Q249 207 256 158Z" fill="#000" stroke="#000" stroke-width="14" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <path d="M144 136H368L444 214L256 444L68 214Z" fill="#FAF8F4" mask="url(#cutb)"/>
+  <path d="M256 158Q263 207 304 214Q263 221 256 270Q249 221 208 214Q249 207 256 158Z" fill="#FF7759"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 993 364" font-family="Dubai,Segoe UI,sans-serif"><defs><marker id="mevaluation1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3A30"/></marker></defs>
+<rect width="993" height="364" rx="12" fill="#F4F7F5"/>
+<polyline points="773,50 730,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation1)"/>
+<polyline points="518,50 475,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation1)"/>
+<polyline points="263,50 220,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation1)"/>
+<polyline points="369,92 369,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation1)"/>
+<polyline points="114,92 114,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation1)"/>
+<polyline points="369,224 369,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation1)"/>
+<polyline points="114,224 114,248 369,248 369,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mevaluation1)"/>
+<rect x="773" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="879" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">100 مهمة نفسها</text>
+<text x="879" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">بالترتيب نفسه</text>
+<text x="879" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">في كل تكرار</text>
+<rect x="518" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">تشغيل لكل طريقة</text>
+<text x="624" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">كل الاستراتيجيات</text>
+<rect x="263" y="8" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="369" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">إقران</text>
+<text x="369" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">النموذج والنسخة</text>
+<text x="369" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">والتكرار نفسها</text>
+<rect x="8" y="8" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="114" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">المكسب</text>
+<text x="114" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">الفرق في</text>
+<text x="114" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">كل تكرار</text>
+<rect x="263" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">إعادة معاينة المهام</text>
+<text x="369" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">100 فرق</text>
+<text x="369" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">10000 عينة</text>
+<rect x="8" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="114" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">فترة t</text>
+<text x="114" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">وحداتها التكرارات</text>
+<rect x="263" y="272" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="369" y="299" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">عرض الفترتين</text>
+<text x="369" y="321" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">مع بيان المخطط</text>
+<text x="369" y="339" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">له مسبقًا</text></svg>

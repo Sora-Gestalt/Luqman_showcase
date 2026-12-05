@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 993 364" font-family="Dubai,Segoe UI,sans-serif"><defs><marker id="mdashboard1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3A30"/></marker></defs>
+<rect width="993" height="364" rx="12" fill="#F4F7F5"/>
+<polyline points="879,92 879,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdashboard1)"/>
+<polyline points="624,92 624,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdashboard1)"/>
+<polyline points="369,92 369,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdashboard1)"/>
+<polyline points="114,92 114,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdashboard1)"/>
+<polyline points="879,224 879,248 369,248 369,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdashboard1)"/>
+<polyline points="624,224 624,248 369,248 369,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdashboard1)"/>
+<polyline points="369,224 369,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdashboard1)"/>
+<polyline points="114,224 114,248 369,248 369,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdashboard1)" marker-start="url(#mdashboard1)"/>
+<polyline points="114,272 114,224" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mdashboard1)"/>
+<rect x="773" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="879" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">اسأل الوكيل</text>
+<text x="879" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">محادثة وأفعال</text>
+<text x="879" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">مباشرة</text>
+<rect x="518" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="624" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">الأدوات</text>
+<text x="624" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">تعريف وتجربة</text>
+<text x="624" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">وتعديل</text>
+<rect x="263" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="369" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">بدء تشغيل</text>
+<text x="369" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">تقدم مباشر</text>
+<rect x="8" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="114" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">نظرة عامة والتشغيلات</text>
+<text x="114" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">والدروس والنتائج</text>
+<rect x="773" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="879" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">lab ask</text>
+<text x="879" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">مهمة بلا درجة</text>
+<rect x="518" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">مخزن الأدوات</text>
+<text x="624" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">الكتابة المباشرة</text>
+<text x="624" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">الوحيدة</text>
+<rect x="263" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">lab run</text>
+<text x="369" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">الأمر المعتاد</text>
+<rect x="8" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="114" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">طبقة البيانات</text>
+<text x="114" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">قراءة فقط</text>
+<rect x="263" y="272" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="369" y="306" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">MongoDB</text>
+<text x="369" y="328" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">بيانات حية</text>
+<rect x="8" y="272" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="114" y="299" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">مجلد لقطة</text>
+<text x="114" y="321" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">لجهاز بلا</text>
+<text x="114" y="339" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">MongoDB</text></svg>

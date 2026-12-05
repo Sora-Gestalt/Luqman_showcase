@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 993 364" font-family="Dubai,Segoe UI,sans-serif"><defs><marker id="mbenchmarks1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3A30"/></marker></defs>
+<rect width="993" height="364" rx="12" fill="#F4F7F5"/>
+<polyline points="773,182 752,182 752,50 730,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mbenchmarks1)"/>
+<polyline points="773,182 730,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mbenchmarks1)"/>
+<polyline points="773,182 752,182 752,314 730,314" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mbenchmarks1)"/>
+<polyline points="518,50 475,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mbenchmarks1)"/>
+<polyline points="263,50 220,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mbenchmarks1)"/>
+<polyline points="518,182 475,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mbenchmarks1)"/>
+<polyline points="263,182 220,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mbenchmarks1)"/>
+<polyline points="518,314 475,314" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mbenchmarks1)"/>
+<polyline points="263,314 220,314" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mbenchmarks1)"/>
+<rect x="773" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="879" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">واجهة المحوّل</text>
+<text x="879" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">reset, observe</text>
+<text x="879" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">step, score</text>
+<rect x="518" y="8" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="624" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">محوّل AppWorld</text>
+<text x="624" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">يقرأ شيفرة Python</text>
+<rect x="263" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">جسر HTTP</text>
+<text x="369" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">سجل كل استدعاء</text>
+<rect x="8" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="114" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">AppWorld 0.1.3.post1</text>
+<text x="114" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">457 واجهة</text>
+<rect x="518" y="140" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="624" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">محوّل WebShop</text>
+<text x="624" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">بحث ونقر</text>
+<rect x="263" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">جسر HTTP</text>
+<text x="369" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">حاوية Python 3.8</text>
+<rect x="8" y="140" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="114" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">WebShop 64fa2a5</text>
+<text x="114" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">1000 منتج</text>
+<text x="114" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">6910 هدف</text>
+<rect x="518" y="272" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="624" y="306" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">أدوات مخصصة</text>
+<text x="624" y="328" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">للعرض فقط</text>
+<rect x="263" y="272" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="299" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">أدوات كبيانات</text>
+<text x="369" y="321" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">مدخلات وقواعد</text>
+<text x="369" y="339" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">بلا شيفرة</text>
+<rect x="8" y="272" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="114" y="299" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">MongoDB</text>
+<text x="114" y="321" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">custom_tools</text>
+<text x="114" y="339" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">بلا درجات</text></svg>

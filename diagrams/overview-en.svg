@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 993 496" font-family="Segoe UI,sans-serif"><defs><marker id="moverview0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3A30"/></marker></defs>
+<rect width="993" height="496" rx="12" fill="#F4F7F5"/>
+<polyline points="220,50 263,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="475,50 518,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="773,50 730,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="624,92 624,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="518,182 475,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)" marker-start="url(#moverview0)"/>
+<polyline points="263,182 220,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)" marker-start="url(#moverview0)"/>
+<polyline points="730,182 773,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="624,224 624,248 369,248 369,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="114,224 114,248 369,248 369,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="624,224 624,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="879,224 879,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="369,356 369,404" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="624,356 624,404" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<polyline points="879,356 879,404" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview0)"/>
+<rect x="8" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="114" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Researcher</text>
+<text x="114" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">types a request</text>
+<text x="114" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">or starts a run</text>
+<rect x="263" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Dashboard</text>
+<text x="369" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">Streamlit, English</text>
+<text x="369" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">and Arabic</text>
+<rect x="518" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Experiment Runner</text>
+<text x="624" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle">runs, saves, resumes</text>
+<rect x="773" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="879" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Lab Config</text>
+<text x="879" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle">every threshold</text>
+<rect x="8" y="140" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="114" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Lesson System</text>
+<text x="114" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle">find, write, test,</text>
+<text x="114" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle">refine</text>
+<rect x="263" y="140" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="369" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Strategy</text>
+<text x="369" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle">plug-in: 4 strategies</text>
+<rect x="518" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Agent Loop</text>
+<text x="624" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle">one step at a time</text>
+<rect x="773" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="879" y="174" font-size="15.5" font-weight="600" fill="#0F241C" text-anchor="middle">Recorder + Classifier</text>
+<text x="879" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle">every tool call</text>
+<rect x="263" y="272" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="306" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">LLM Client</text>
+<text x="369" y="328" font-size="14.5" fill="#1F3A30" text-anchor="middle">plug-in, one API</text>
+<rect x="518" y="272" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="306" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Benchmark Adapter</text>
+<text x="624" y="328" font-size="14.5" fill="#1F3A30" text-anchor="middle">plug-in</text>
+<rect x="773" y="272" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="879" y="306" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Repositories</text>
+<text x="879" y="328" font-size="14.5" fill="#1F3A30" text-anchor="middle">all reads and writes</text>
+<rect x="263" y="404" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="369" y="438" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">llama.cpp server</text>
+<text x="369" y="460" font-size="14.5" fill="#1F3A30" text-anchor="middle">Qwen3.5, local</text>
+<rect x="518" y="404" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="624" y="438" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">Benchmarks in Docker</text>
+<text x="624" y="460" font-size="14.5" fill="#1F3A30" text-anchor="middle">AppWorld, WebShop</text>
+<rect x="773" y="404" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="879" y="438" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">MongoDB</text>
+<text x="879" y="460" font-size="14.5" fill="#1F3A30" text-anchor="middle">full records</text></svg>

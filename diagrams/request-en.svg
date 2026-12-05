@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 993 232" font-family="Segoe UI,sans-serif"><defs><marker id="mrequest0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3A30"/></marker></defs>
+<rect width="993" height="232" rx="12" fill="#F4F7F5"/>
+<polyline points="220,50 263,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mrequest0)"/>
+<polyline points="475,50 518,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mrequest0)"/>
+<polyline points="730,50 773,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mrequest0)"/>
+<polyline points="879,92 879,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mrequest0)"/>
+<polyline points="773,182 730,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mrequest0)"/>
+<polyline points="518,182 475,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mrequest0)"/>
+<polyline points="263,182 220,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#mrequest0)"/>
+<rect x="8" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="114" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">1. Request</text>
+<text x="114" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle">typed by the user</text>
+<rect x="263" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">2. Dashboard</text>
+<text x="369" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle">strategy and tools</text>
+<text x="369" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle">are chosen</text>
+<rect x="518" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">3. lab ask</text>
+<text x="624" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle">the Lab&#x27;s own command</text>
+<rect x="773" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="879" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">4. Runner</text>
+<text x="879" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle">creates a run record</text>
+<rect x="773" y="140" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="879" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">5. Agent Loop</text>
+<text x="879" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle">model acts, tools answer</text>
+<rect x="518" y="140" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="624" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">6. MongoDB</text>
+<text x="624" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle">each step is stored</text>
+<rect x="263" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">7. Live feed</text>
+<text x="369" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle">steps and failures</text>
+<text x="369" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle">appear</text>
+<rect x="8" y="140" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="114" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle">8. Result</text>
+<text x="114" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle">answer or purchase,</text>
+<text x="114" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle">not scored</text></svg>

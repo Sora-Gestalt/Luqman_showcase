@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 993 496" font-family="Dubai,Segoe UI,sans-serif"><defs><marker id="moverview1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3A30"/></marker></defs>
+<rect width="993" height="496" rx="12" fill="#F4F7F5"/>
+<polyline points="773,50 730,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="518,50 475,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="220,50 263,50" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="369,92 369,140" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="475,182 518,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)" marker-start="url(#moverview1)"/>
+<polyline points="730,182 773,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)" marker-start="url(#moverview1)"/>
+<polyline points="263,182 220,182" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="369,224 369,248 624,248 624,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="879,224 879,248 624,248 624,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="369,224 369,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="114,224 114,272" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="624,356 624,404" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="369,356 369,404" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<polyline points="114,356 114,404" fill="none" stroke="#1F3A30" stroke-width="1.7" marker-end="url(#moverview1)"/>
+<rect x="773" y="8" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="879" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">الباحث</text>
+<text x="879" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">يكتب طلبًا</text>
+<text x="879" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">أو يبدأ تشغيلًا</text>
+<rect x="518" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="35" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">لوحة التحكم</text>
+<text x="624" y="57" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">Streamlit</text>
+<text x="624" y="75" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">عربي وإنجليزي</text>
+<rect x="263" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">مشغّل التجارب</text>
+<text x="369" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">يشغّل ويحفظ ويستأنف</text>
+<rect x="8" y="8" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="114" y="42" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">إعدادات المختبر</text>
+<text x="114" y="64" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">كل العتبات</text>
+<rect x="773" y="140" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="879" y="167" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">نظام الدروس</text>
+<text x="879" y="189" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">اكتشاف وكتابة</text>
+<text x="879" y="207" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">واختبار وتحسين</text>
+<rect x="518" y="140" width="212" height="84" rx="10" fill="#E2EDE7" stroke="#0F7A5C" stroke-width="1.5"/>
+<text x="624" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">الاستراتيجية</text>
+<text x="624" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">قابلة للتبديل: 4 طرق</text>
+<rect x="263" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">حلقة الوكيل</text>
+<text x="369" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">خطوة بخطوة</text>
+<rect x="8" y="140" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="114" y="174" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">المسجّل والمصنّف</text>
+<text x="114" y="196" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">كل استدعاء أداة</text>
+<rect x="518" y="272" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="624" y="306" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">عميل النموذج</text>
+<text x="624" y="328" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">قابل للتبديل</text>
+<rect x="263" y="272" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="369" y="306" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">محوّل المعيار</text>
+<text x="369" y="328" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">قابل للتبديل</text>
+<rect x="8" y="272" width="212" height="84" rx="10" fill="#FFFFFF" stroke="#0F241C" stroke-width="1.5"/>
+<text x="114" y="306" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">المستودعات</text>
+<text x="114" y="328" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">كل القراءة والكتابة</text>
+<rect x="518" y="404" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="624" y="438" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">خادم llama.cpp</text>
+<text x="624" y="460" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">Qwen3.5 محلي</text>
+<rect x="263" y="404" width="212" height="84" rx="10" fill="#FBF6EA" stroke="#B8892F" stroke-width="1.5"/>
+<text x="369" y="438" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">المعايير في Docker</text>
+<text x="369" y="460" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">AppWorld و WebShop</text>
+<rect x="8" y="404" width="212" height="84" rx="10" fill="#D3DED8" stroke="#1F3A30" stroke-width="1.5"/>
+<text x="114" y="438" font-size="17.5" font-weight="600" fill="#0F241C" text-anchor="middle" direction="rtl">MongoDB</text>
+<text x="114" y="460" font-size="14.5" fill="#1F3A30" text-anchor="middle" direction="rtl">السجلات كاملة</text></svg>
