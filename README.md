@@ -27,6 +27,16 @@ measures whether the lessons help, by comparing strategies on the same tasks, mo
 > This is a showcase of the project: its design, diagrams, findings and documents. The source code
 > is kept private.
 
+## Demo
+
+
+
+https://github.com/user-attachments/assets/3d48ff08-0832-44ac-9438-34c9ca5f0c47
+
+
+
+
+
 ## Findings
 
 On **AppWorld**, keeping tested lessons always in the agent's context (**PersistentLessons**) had
