@@ -13,7 +13,8 @@
   <a href="#architecture">Architecture</a> ·
   <a href="#diagrams">Diagrams</a> ·
   <a href="#documents">Documents</a> ·
-  <a href="#team">Team</a>
+  <a href="#team">Team</a> ·
+  <a href="#affiliation">Affiliation</a>
 </p>
 
 ---
@@ -146,11 +147,24 @@ Each diagram is also available in Arabic: replace `-en` with `-ar` in its file n
 |---|---|
 | **Nawaf Al Taleb** · نواف ال طالب · [LinkedIn](https://www.linkedin.com/in/nawaf-al-taleb-19a693371/) | Planning, design and architecture; directed the Lab's implementation; dashboard and bilingual interface; experiment decisions; next design; documentation and demo |
 | **Rashid Binkulaib** · راشد بن كليب · [LinkedIn](https://www.linkedin.com/in/rashid-binkulaib-578061388/) | Project idea and management; ran the experiments on the RTX 4090 machine |
-| **Hisham Aleisa** · هشام العيسى | Project PRD document |
-| **Raed** · رائد | Tech stack and decisions document |
+| **Hisham Aleissa** · هشام العيسى · [LinkedIn](https://www.linkedin.com/in/hisham-aleissa/) | Project PRD document |
+| **Raed Aljohany** · رائد الجهني · [LinkedIn](https://www.linkedin.com/in/raed-aljohany-3669a63ba/) | Tech stack and decisions document |
 | **Abdulmalik Alqahtani** · عبدالملك القحطاني · [LinkedIn](https://www.linkedin.com/in/devabdulmalik/) | Testing document |
 
 The code was written with AI coding agents under the team's direction.
+
+## Affiliation
+
+<p>
+  <img src="brand/tuwaiq-club.png" alt="Tuwaiq Club" height="72">
+  &nbsp;&nbsp;
+  <img src="brand/tuwaiq-academy.png" alt="Tuwaiq Academy" height="72">
+</p>
+
+Developed within the **Artificial Intelligence Track**, **Tuwaiq Club – King Saud University**,
+supported by **Tuwaiq Academy**, under the leadership of **Meshal Alrashed**, AI Track Lead.
+
+طُوِّر ضمن مسار الذكاء الاصطناعي في نادي طويق بجامعة الملك سعود، بدعم من أكاديمية طويق، وبقيادة مشعل الراشد، قائد مسار الذكاء الاصطناعي.
 
 ## Acknowledgements
 
